@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - UOTC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#ffffff',
+                        accent: '#d4af37',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+    <!-- Navbar -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-3xl font-bold tracking-tighter flex items-center gap-2">
+                        <i class="fas fa-cross text-black"></i> UOTC
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="search.html" class="text-gray-700 hover:text-black transition">New Arrivals</a>
+                    <a href="search.html" class="text-gray-700 hover:text-black transition">Collections</a>
+                    <a href="index.html#about" class="text-gray-700 hover:text-black transition">About</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="search.html" class="text-gray-700 hover:text-black"><i class="fas fa-search"></i></a>
+                    <a href="cart.html" class="text-black"><i class="fas fa-shopping-bag"></i></a>
+                    <a href="login.html" class="text-gray-700 hover:text-black"><i class="fas fa-user"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Content -->
+    <section class="pt-32 pb-24 min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl font-bold font-serif mb-10">Your Cart</h1>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Cart Items -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                        <!-- Item 1 -->
+                        <div class="p-6 border-b border-gray-100 flex gap-6">
+                            <div class="w-24 h-24 flex-shrink-0 rounded-md overflow-hidden bg-gray-100">
+                                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Product" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex justify-between items-start">
+                                        <h3 class="text-lg font-bold font-serif"><a href="product-detail.html">The Romans 1:16 Tee</a></h3>
+                                        <p class="font-bold">$35.00</p>
+                                    </div>
+                                    <p class="text-gray-500 text-sm mt-1">Size: M | Color: White</p>
+                                </div>
+                                <div class="flex justify-between items-center mt-4">
+                                    <div class="flex items-center border border-gray-300 rounded">
+                                        <button class="px-3 py-1 text-gray-600 hover:bg-gray-100">-</button>
+                                        <span class="px-3 py-1 font-medium">1</span>
+                                        <button class="px-3 py-1 text-gray-600 hover:bg-gray-100">+</button>
+                                    </div>
+                                    <button class="text-red-500 text-sm hover:underline">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Item 2 -->
+                        <div class="p-6 border-b border-gray-100 flex gap-6">
+                            <div class="w-24 h-24 flex-shrink-0 rounded-md overflow-hidden bg-gray-100">
+                                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Product" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex justify-between items-start">
+                                        <h3 class="text-lg font-bold font-serif"><a href="product-detail.html">Fearfully Made Hoodie</a></h3>
+                                        <p class="font-bold">$65.00</p>
+                                    </div>
+                                    <p class="text-gray-500 text-sm mt-1">Size: L | Color: Black</p>
+                                </div>
+                                <div class="flex justify-between items-center mt-4">
+                                    <div class="flex items-center border border-gray-300 rounded">
+                                        <button class="px-3 py-1 text-gray-600 hover:bg-gray-100">-</button>
+                                        <span class="px-3 py-1 font-medium">1</span>
+                                        <button class="px-3 py-1 text-gray-600 hover:bg-gray-100">+</button>
+                                    </div>
+                                    <button class="text-red-500 text-sm hover:underline">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-xl shadow-sm p-6 sticky top-24">
+                        <h2 class="text-lg font-bold font-serif mb-6">Order Summary</h2>
+                        <div class="space-y-4">
+                            <div class="flex justify-between text-gray-600">
+                                <span>Subtotal</span>
+                                <span>$100.00</span>
+                            </div>
+                            <div class="flex justify-between text-gray-600">
+                                <span>Shipping</span>
+                                <span>$5.00</span>
+                            </div>
+                            <div class="flex justify-between text-gray-600">
+                                <span>Tax</span>
+                                <span>$8.00</span>
+                            </div>
+                            <div class="border-t border-gray-100 pt-4 flex justify-between font-bold text-lg">
+                                <span>Total</span>
+                                <span>$113.00</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-black text-white font-bold py-4 rounded-lg mt-8 hover:bg-gray-800 transition shadow-lg">
+                            Proceed to Checkout
+                        </button>
+                        <p class="text-center text-xs text-gray-400 mt-4">Secure Checkout. 30-Day Returns.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-1">
+                    <h3 class="text-2xl font-bold mb-6 font-serif">UOTC</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        We are Unashamed of the Cross. Our mission is to spark conversations and embolden believers to wear their faith on their sleeves—literally.
+                    </p>
+                </div>
+                <!-- Reduced footer for inner pages for cleaner look or keep consistent? I'll keep consistent for now -->
+                <div>
+                    <h4 class="font-bold mb-6 uppercase tracking-wider text-sm">Shop</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="search.html" class="hover:text-white transition">New Arrivals</a></li>
+                        <li><a href="search.html" class="hover:text-white transition">Men's Collection</a></li>
+                        <li><a href="search.html" class="hover:text-white transition">Women's Collection</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 uppercase tracking-wider text-sm">Company</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Our Testimony</a></li>
+                        <li><a href="#" class="hover:text-white transition">Statement of Faith</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 uppercase tracking-wider text-sm">Support</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition">Shipping</a></li>
+                        <li><a href="#" class="hover:text-white transition">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-gray-900 text-center text-gray-500 text-sm">
+                &copy; 2024 UOTC Clothing. Soli Deo Gloria.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
